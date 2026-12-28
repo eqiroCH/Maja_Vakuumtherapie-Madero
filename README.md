@@ -4,10 +4,10 @@ Website für Balance Beauty & Body by Maja (Vakuumtherapie, Madero, Massage) in 
 
 Reines HTML und CSS, kein Build-Schritt.
 
-- `index.html`: Startseite mit Preisen und «Wo zwickt's?»-Wähler
+- `index.html`: Startseite mit Preisen nach Körperstelle («Wo zwickt's?») und WhatsApp-Anfrage pro Behandlung
 - `impressum.html`: Impressum und Datenschutz
 - `style.css`: Farben und Schriften stehen als Variablen am Anfang
-- `img/`, `fonts/`: Bilder und selbst gehostete Schriften (Marcellus, Figtree, beide SIL OFL)
+- `img/`, `fonts/`: Bilder und selbst gehostete Schriften (Forum, Alegreya Sans, beide SIL OFL)
 
 Lokal ansehen:
 
